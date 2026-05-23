@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+data/reports_cache/*.db
+data/knowledge_base/*.db
+models/*.pkl
+reports/*.html
+reports/*.png
+.DS_Store
+*.log

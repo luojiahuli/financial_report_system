@@ -1,0 +1,46 @@
+# 财报分析多智能体系统配置
+system:
+  name: "Financial Report Multi-Agent System"
+  version: "1.0.0"
+
+# 数据路径
+paths:
+  cache_dir: "data/reports_cache"
+  kb_dir: "data/knowledge_base"
+  model_dir: "models"
+  reports_dir: "reports"
+
+# 追踪的股票（默认）
+stocks:
+  tracked:
+    - "000001"  # 平安银行
+    - "000002"  # 万科A
+    - "600000"  # 浦发银行
+    - "600016"  # 民生银行
+    - "600036"  # 招商银行
+    - "601318"  # 中国平安
+    - "601328"  # 交通银行
+    - "601398"  # 工商银行
+    - "601988"  # 中国银行
+    - "601012"  # 隆基绿能
+
+# 量化模型参数
+quant:
+  lookback_days: 90
+  forward_days: 30
+  min_samples: 10
+  models:
+    - linear
+    - ridge
+    - rf
+    - gb
+
+# 飞书配置（从环境变量读取）
+feishu:
+  app_id_env: "FEISHU_APP_ID"
+  app_secret_env: "FEISHU_APP_SECRET"
+  chat_id_env: "FEISHU_CHAT_ID"
+
+# GitHub配置
+github:
+  default_branch: "main"
